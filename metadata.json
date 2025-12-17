@@ -1,0 +1,5 @@
+{
+  "name": "Smart Color Palette Generator (SCPG)",
+  "description": "A modern, minimalist AI-powered color palette generator. Enter a keyword or mood like 'Vintage 80s' and get 5 hex color codes, a visual palette, and an aesthetic justification.",
+  "requestFramePermissions": []
+}
